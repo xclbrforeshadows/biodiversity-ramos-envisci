@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A study site on biodiversity loss in the Asia Pacific: what the numbers mean, where wildlife is thinning, and which claims you can defend." />
+  <title>Biodiversity Loss in the Asia Pacific — Arc of Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#top">Arc of Life</a>
+      <nav class="nav-desktop" aria-label="Sections">
+        <a href="#scale">The numbers</a>
+        <a href="#places">Places</a>
+        <a href="#species">Species</a>
+        <a href="#causes">Causes</a>
+        <a href="#action">What works</a>
+        <a href="#check">Quiz</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn-header" id="a11y-btn" aria-expanded="false" aria-controls="a11y-panel">
+          Accessibility
+        </button>
+        <button type="button" class="btn-icon" id="menu-btn" aria-expanded="false" aria-controls="menu-panel">
+          <span class="sr-only">Open menu</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav-mobile" id="menu-panel" hidden aria-label="Sections">
+      <a href="#scale">The numbers</a>
+      <a href="#places">Places</a>
+      <a href="#species">Species</a>
+      <a href="#causes">Causes</a>
+      <a href="#action">What works</a>
+      <a href="#check">Quiz</a>
+      <a href="#sources">Sources</a>
+    </nav>
+    <div class="a11y-panel" id="a11y-panel" hidden>
+      <div class="a11y-inner">
+        <div>
+          <p class="a11y-label" id="text-size-label">Text size</p>
+          <div class="a11y-group" role="group" aria-labelledby="text-size-label">
+            <button type="button" class="chip" data-text="md" aria-pressed="true">Default</button>
+            <button type="button" class="chip" data-text="lg" aria-pressed="false">Large</button>
+            <button type="button" class="chip" data-text="xl" aria-pressed="false">Larger</button>
+          </div>
+        </div>
+        <div>
+          <p class="a11y-label" id="contrast-label">Contrast</p>
+          <div class="a11y-group" role="group" aria-labelledby="contrast-label">
+            <button type="button" class="chip" data-contrast="standard" aria-pressed="true">Standard</button>
+            <button type="button" class="chip" data-contrast="high" aria-pressed="false">High contrast</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker coral">A study site for a final exam</p>
+          <h1 id="hero-title">Biodiversity loss in the Asia Pacific</h1>
+          <p class="lede">
+            Monitored wildlife populations here shrank by about 60% from 1970 to 2020.
+            This page explains what that number means, where the loss shows up, and which claims you can defend.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#scale">Start with the numbers</a>
+            <a class="btn-outline" href="#species">Species ledger</a>
+          </div>
+          <p class="note">
+            Built to be read on a phone. Use Accessibility in the header to enlarge text or switch to high contrast.
+            Every figure below is sourced.
+          </p>
+        </div>
+        <aside class="hero-panel" aria-label="Key figure">
+          <svg class="arc-mark" viewBox="0 0 280 92" aria-hidden="true">
+            <path d="M8 78c48-62 104-70 168-58" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+            <path d="M28 84c42-40 92-46 150-34" fill="none" stroke="var(--paper-2)" stroke-width="8" stroke-linecap="round"/>
+            <path d="M52 88c34-22 72-24 118-12" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+          </svg>
+          <p class="panel-kicker">Living Planet Index · Asia Pacific</p>
+          <p class="panel-stat">−60%</p>
+          <p class="panel-text">
+            Average change in monitored wildlife populations, 1970–2020. Not a count of extinctions.
+          </p>
+          <p class="panel-source">Source: WWF Living Planet Report 2024, with ZSL.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- REGION -->
+    <section class="section" aria-labelledby="region-title">
+      <div class="container">
+        <p class="kicker moss">Where this site looks</p>
+        <h2 id="region-title">One region, many kinds of life</h2>
+        <div class="two-col">
+          <div class="prose">
+            <p>
+              Biodiversity is variety at three levels: genes, species and ecosystems. Losing it can mean a species vanishes.
+              More often, at first, it means populations shrink until a forest or a reef is still there and no longer works.
+            </p>
+            <p>
+              Here, Asia Pacific means East Asia, Southeast Asia, Australia, New Zealand and the Pacific islands —
+              from the Mekong and the Himalayan edge to the Coral Triangle and the open ocean.
+              South Asia has its own story and is not the focus.
+            </p>
+            <p>
+              The region holds a large share of the places Conservation International recognizes as biodiversity hotspots:
+              rich in species found nowhere else, and already stripped of much of their original habitat.
+            </p>
+          </div>
+          <ul class="hotspot-list">
+            <li><strong>Himalaya</strong> — High mountains from Nepal into northern Myanmar and southwest China</li>
+            <li><strong>Mountains of Southwest China</strong> — Temperate forests, including giant panda habitat</li>
+            <li><strong>Indo-Burma</strong> — Myanmar across mainland Southeast Asia into southern China</li>
+            <li><strong>Sundaland</strong> — Malay Peninsula, Borneo, Sumatra and Java</li>
+            <li><strong>Wallacea</strong> — Islands between the Asian and Australian shelves, including Sulawesi</li>
+            <li><strong>Philippines</strong> — An archipelago with very high numbers of species found nowhere else</li>
+            <li><strong>Japan</strong> — Crowded islands that still hold many endemic plants and animals</li>
+            <li><strong>East Melanesian Islands</strong> — Solomon Islands, Vanuatu and nearby islands</li>
+            <li><strong>Polynesia–Micronesia</strong> — Thousands of small islands; some species live on a single atoll</li>
+            <li><strong>New Caledonia</strong> — An ancient, isolated island with extreme plant endemism</li>
+            <li><strong>New Zealand</strong> — Long isolation, where birds filled roles mammals hold elsewhere</li>
+            <li><strong>Southwest Australia</strong> — A Mediterranean floral hotspot</li>
+            <li><strong>Forests of East Australia</strong> — Coastal and montane forests down the eastern edge</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCALE -->
+    <section class="section" id="scale" aria-labelledby="scale-title">
+      <div class="container">
+        <p class="kicker coral">01 — The scale</p>
+        <h2 id="scale-title">A 60% drop, and what it is not</h2>
+        <p class="prose">
+          Asia Pacific is not the steepest line in the 2024 index. Latin America and the Caribbean fell further.
+          A 60% loss of abundance is still a collapse, and it is happening in some of the most species-rich seas and forests on Earth.
+        </p>
+        <div class="stat-row">
+          <div class="stat">
+            <p class="stat-value">−85%</p>
+            <p class="stat-label">Freshwater populations, worldwide</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">−69%</p>
+            <p class="stat-label">Terrestrial populations, worldwide</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">−56%</p>
+            <p class="stat-label">Marine populations, worldwide</p>
+          </div>
+        </div>
+        <p class="note">Those three are global, not Asia Pacific only. Freshwater is the steepest system on Earth, which is why the Mekong matters later.</p>
+
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Regional declines, 1970–2020</h3>
+            <p class="note">Asia Pacific is marked in rust. These are separate regional indices. They are not slices of the global 73%.</p>
+            <div class="bars" role="img" aria-label="Bar chart of regional wildlife population declines">
+              <div class="bar-row">
+                <span class="bar-label">Latin America</span>
+                <div class="bar-track"><div class="bar-fill" style="width:95%"></div></div>
+                <span class="bar-num">95%</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Africa</span>
+                <div class="bar-track"><div class="bar-fill" style="width:76%"></div></div>
+                <span class="bar-num">76%</span>
+              </div>
+              <div class="bar-row focus">
+                <span class="bar-label">Asia Pacific</span>
+                <div class="bar-track"><div class="bar-fill coral" style="width:60%"></div></div>
+                <span class="bar-num">60%</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">North America</span>
+                <div class="bar-track"><div class="bar-fill" style="width:39%"></div></div>
+                <span class="bar-num">39%</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Europe</span>
+                <div class="bar-track"><div class="bar-fill" style="width:35%"></div></div>
+                <span class="bar-num">35%</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <table class="data-table">
+              <caption>The same figures, as a table</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Region</th>
+                  <th scope="col">Average decline</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Latin America &amp; the Caribbean</th><td>95%</td></tr>
+                <tr><th scope="row">Africa</th><td>76%</td></tr>
+                <tr class="focus-row"><th scope="row">Asia Pacific</th><td>60%</td></tr>
+                <tr><th scope="row">North America</th><td>39%</td></tr>
+                <tr><th scope="row">Europe &amp; Central Asia</th><td>35%</td></tr>
+                <tr><th scope="row">World average</th><td>73%</td></tr>
+              </tbody>
+            </table>
+            <p class="note">
+              Source: Living Planet Index, Zoological Society of London, published in WWF’s Living Planet Report 2024.
+              The index follows almost 35,000 population trends for 5,495 species.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLACES -->
+    <section class="section" id="places" aria-labelledby="places-title">
+      <div class="container">
+        <p class="kicker coral">02 — Places</p>
+        <h2 id="places-title">Four landscapes, four different failures</h2>
+        <p class="prose">A single “Asia Pacific wildlife” story hides the mechanism. These are the four you can actually explain.</p>
+
+        <article class="place">
+          <p class="place-index" aria-hidden="true">01</p>
+          <div>
+            <p class="kicker moss">Ocean</p>
+            <h3>The Coral Triangle and the reefs</h3>
+            <p>
+              Six countries share the Coral Triangle: Indonesia, Malaysia, Papua New Guinea, the Philippines, Solomon Islands and Timor-Leste.
+              Conservation groups working there call it the center of marine life — on the order of three-quarters of the world’s coral species.
+            </p>
+            <p>
+              In 2024 the IUCN Red List found 44% of warm-water reef-building corals threatened with extinction, up from about one-third in 2008.
+              Climate change is the main threat, through marine heatwaves and bleaching. A 2026 IUCN Red List of Ecosystems assessment then classed
+              96% of these reef ecosystems as Critically Endangered once future warming is included — the Coral Triangle and the Great Barrier Reef among them.
+            </p>
+            <p>
+              Read the caveat, because it is the part worth saying out loud. Looking only at the past 50 years, without future projections,
+              24% would already be Critically Endangered, and reefs in East Asia have so far been more resilient than many others.
+              The reefs are not gone. The risk of losing them is no longer distant.
+            </p>
+          </div>
+        </article>
+
+        <article class="place">
+          <p class="place-index" aria-hidden="true">02</p>
+          <div>
+            <p class="kicker moss">Forest</p>
+            <h3>Sundaland’s forests</h3>
+            <p>
+              Sundaland — the Malay Peninsula, Borneo, Sumatra and Java — is where several of the animals in the ledger still live:
+              orangutans, the Javan rhino, the Sumatran tiger, the helmeted hornbill.
+            </p>
+            <p>
+              The pressure is familiar and specific. Lowland forest has been cut for timber, pulp and oil palm, then cut again by roads and mines.
+              A canopy can look intact from above and still be too fragmented for an ape that needs continuous forest.
+              The problem is not that palm oil exists. It is that demand was met by clearing primary forest instead of land that was already open.
+            </p>
+          </div>
+        </article>
+
+        <article class="place">
+          <p class="place-index" aria-hidden="true">03</p>
+          <div>
+            <p class="kicker moss">Freshwater</p>
+            <h3>The Mekong</h3>
+            <p>
+              The Mekong runs from the Tibetan plateau to a delta on the South China Sea.
+              It supports one of the largest inland fisheries on Earth, and the people who eat from it.
+            </p>
+            <p>
+              Freshwater life is the steepest line in the global index: monitored freshwater populations fell 85% worldwide from 1970 to 2020.
+              On this river the loss has names. WWF, citing the Mekong Forgotten Fishes report, says at least 19% of assessed Mekong fishes
+              are estimated to be heading toward extinction, and 18% are already Critically Endangered.
+              Dams block migration. Sand mining and heavy fishing change the river itself.
+              The Irrawaddy dolphin is the animal people picture. The fishes are the larger loss.
+            </p>
+            <p>
+              Upstream, the Yangtze already showed where a great Asian river can end.
+              The baiji, a freshwater dolphin, was declared functionally extinct after a 2006 survey found none.
+            </p>
+          </div>
+        </article>
+
+        <article class="place">
+          <p class="place-index" aria-hidden="true">04</p>
+          <div>
+            <p class="kicker moss">Islands</p>
+            <h3>Pacific islands</h3>
+            <p>
+              On continents, a species usually has somewhere else to be. On an island, it may exist on that island alone.
+              That is why the Pacific holds so much uniqueness, and why it has lost so many birds.
+            </p>
+            <p>
+              The introductions are ordinary animals with extraordinary effects: rats, cats, and on Guam the brown tree snake,
+              which removed most of the island’s native forest birds. Low atolls have a second problem.
+              As seas rise and storms push salt inland, there is no uphill for a coastal forest to move to.
+              Island recovery, when it works, is often unglamorous: remove the invaders, guard the nests, keep people in the work.
+              The kakapo is that story.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SPECIES -->
+    <section class="section" id="species" aria-labelledby="species-title">
+      <div class="container">
+        <p class="kicker coral">03 — Species</p>
+        <h2 id="species-title">A short field ledger</h2>
+        <p class="prose">
+          Twelve animals is not the crisis. It is a set you can remember, each tied to a place and a pressure.
+          Ranks follow the IUCN Red List. Recovery does not mean the rank has been lifted — the kakapo is still Critically Endangered.
+        </p>
+        <div class="filter-row" role="group" aria-label="Filter species">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true">All species</button>
+          <button type="button" class="chip" data-filter="CR" aria-pressed="false">Critically Endangered</button>
+          <button type="button" class="chip" data-filter="EN" aria-pressed="false">Endangered</button>
+          <button type="button" class="chip" data-filter="VU" aria-pressed="false">Vulnerable</button>
+          <button type="button" class="chip" data-filter="recovering" aria-pressed="false">Signs of recovery</button>
+        </div>
+        <p class="filter-count" id="filter-count" aria-live="polite">Showing 12 of 12</p>
+
+        <ul class="species-list" id="species-list">
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Javan rhinoceros</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Rhinoceros sondaicus</p>
+            <p class="place-line">Forest · Ujung Kulon National Park, Java</p>
+            <p>Fewer than 80 survive, every one of them in a single park. With the whole species in one place, a disease, a tsunami or a poaching spike is not a local problem. It is an extinction.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Tapanuli orangutan</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Pongo tapanuliensis</p>
+            <p class="place-line">Forest · Batang Toru, Sumatra</p>
+            <p>Named as its own species only in 2017, and already the rarest great ape. About 800 animals remain in one forest block, cut by roads, mining plans and fragmentation.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Saola</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Pseudoryx nghetinhensis</p>
+            <p class="place-line">Forest · Annamite Mountains, Laos and Vietnam</p>
+            <p>Sometimes called the Asian unicorn, because confirmed sightings are so rare. It was unknown to science until 1992. Wire snares set for other animals may be emptying the forest of it.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Helmeted hornbill</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Rhinoplax vigil</p>
+            <p class="place-line">Forest · Sundaland</p>
+            <p>Hunted for the solid keratin casque on its bill, traded as “red ivory.” It needs large old trees to nest — the same trees logging takes first.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Sunda pangolin</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Manis javanica</p>
+            <p class="place-line">Forest · Southeast Asia</p>
+            <p>Pangolins are among the most trafficked mammals on Earth. Scales and meat move through illegal trade faster than the animals can reproduce.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Sumatran tiger</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Panthera tigris sumatrae</p>
+            <p class="place-line">Forest · Sumatra</p>
+            <p>The last island tiger. A few hundred remain, squeezed by forest clearance for pulp and oil palm, and by snares set in what forest is left.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Philippine eagle</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Pithecophaga jefferyi</p>
+            <p class="place-line">Forest · Philippines</p>
+            <p>An endemic that needs a vast territory of forest to raise a single chick. As lowland and montane forest is cut, pairs lose the room a nest requires.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="false">
+            <div class="species-head">
+              <h3>Hawksbill turtle</h3>
+              <p class="rank">CR · Critically Endangered</p>
+            </div>
+            <p class="latin">Eretmochelys imbricata</p>
+            <p class="place-line">Ocean · Coral reefs, including the Great Barrier Reef</p>
+            <p>On Milman Island in the Great Barrier Reef, nesting females fell by 57% between 1990 and 2018. Hawksbills are still taken for their shell, and the reefs they depend on are bleaching.</p>
+          </li>
+          <li class="species" data-rank="EN" data-recovering="false">
+            <div class="species-head">
+              <h3>Irrawaddy dolphin</h3>
+              <p class="rank">EN · Endangered</p>
+            </div>
+            <p class="latin">Orcaella brevirostris</p>
+            <p class="place-line">Freshwater · Mekong and other large Asian rivers</p>
+            <p>The species is Endangered. The Mekong population is in a worse state: Critically Endangered, with surveys over the last decade finding on the order of 90 animals.</p>
+          </li>
+          <li class="species" data-rank="EN" data-recovering="false">
+            <div class="species-head">
+              <h3>Asian elephant</h3>
+              <p class="rank">EN · Endangered</p>
+            </div>
+            <p class="latin">Elephas maximus</p>
+            <p class="place-line">Forest · South and Southeast Asia</p>
+            <p>Still widespread on a map, and still losing ground. Farms, roads and plantations split herds into groups too small to keep a healthy range.</p>
+          </li>
+          <li class="species" data-rank="CR" data-recovering="true">
+            <div class="species-head">
+              <h3>Kakapo</h3>
+              <p class="rank">CR · Critically Endangered · recovering</p>
+            </div>
+            <p class="latin">Strigops habroptila</p>
+            <p class="place-line">Islands · New Zealand</p>
+            <p>A flightless night parrot. In 1995 the world had 51. Guarding every nest, naming every bird and removing predators has brought the population into the low hundreds. It is still Critically Endangered.</p>
+          </li>
+          <li class="species" data-rank="VU" data-recovering="true">
+            <div class="species-head">
+              <h3>Giant panda</h3>
+              <p class="rank">VU · Vulnerable · recovering</p>
+            </div>
+            <p class="latin">Ailuropoda melanoleuca</p>
+            <p class="place-line">Forest · Mountains of central China</p>
+            <p>Moved from Endangered to Vulnerable in 2016 after decades of reserves and bamboo corridors. Proof that habitat protection can bend the curve — and that “better” is not the same as “safe.”</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CAUSES -->
+    <section class="section" id="causes" aria-labelledby="causes-title">
+      <div class="container">
+        <p class="kicker coral">04 — Causes</p>
+        <h2 id="causes-title">Five direct drivers</h2>
+        <p class="prose">
+          IPBES, in its 2019 global assessment, ranked the direct drivers of nature’s decline in this order:
+          land and sea use, direct exploitation, climate change, pollution, then invasive species.
+          The order is not identical in every ecosystem. For coral, climate jumps the queue.
+        </p>
+        <ol class="drivers">
+          <li>
+            <span class="driver-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Land and sea are converted</h3>
+              <p class="lead">The threat reported most often, in this region and in every other.</p>
+              <p>
+                Forest becomes plantation, field, mine or city. Coasts become ports and ponds. Rivers are dammed.
+                The Living Planet Report traces most of that pressure to food systems: what is grown, caught and shipped.
+                Habitat does not have to vanish entirely. Breaking it into pieces is enough to lose the animals that need a large, quiet range.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="driver-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Species are taken faster than they return</h3>
+              <p class="lead">Fishing, hunting, logging and illegal trade.</p>
+              <p>
+                Overfishing empties reefs and the Mekong. Snares in the Annamites do not ask which animal they catch.
+                Pangolin scales, rhino horn, tiger parts and hornbill casques are luxury and medicine markets, not village accidents.
+                Taking breeding adults — nesting turtles, hornbills at a nest hole — cuts the next generation, not just today’s count.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="driver-num" aria-hidden="true">03</span>
+            <div>
+              <h3>The climate is moving the rules</h3>
+              <p class="lead">Not the top threat for every forest. Decisive for coral.</p>
+              <p>
+                Heatwaves bleach reefs. The IPCC has warned that 70 to 90 percent of coral reefs are likely to be lost even if warming is held to 1.5°C.
+                Mountain species are pushed upslope until there is no upslope left. Sea-level rise squeezes atolls.
+                Climate is not an excuse to ignore habitat — a bleached reef inside a protected area still needs the warming to stop.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="driver-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Pollution is a regional signature</h3>
+              <p class="lead">The Living Planet Report flags it especially in Asia and the Pacific.</p>
+              <p>
+                Sediment from cleared hills smothers coral. Fertilizer feeds algal blooms. Plastic and discarded gear ride rivers out to reefs.
+                Some of this is visible, which makes it easy to overrate next to the forest that was removed. It is still a real pressure, and it is one this region is cited for.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="driver-num" aria-hidden="true">05</span>
+            <div>
+              <h3>New species rewrite island rules</h3>
+              <p class="lead">The quietest driver, and the cruelest on islands.</p>
+              <p>
+                A rat, a cat or a snake can erase birds that never evolved a defense against them.
+                Islands in Polynesia, New Zealand and Guam show the pattern again and again. Disease travels with the same traffic.
+                Invasive species are why island conservation spends so much effort on fences, traps and quarantine rather than on posters alone.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ACTION -->
+    <section class="section" id="action" aria-labelledby="action-title">
+      <div class="container">
+        <p class="kicker coral">05 — What still works</p>
+        <h2 id="action-title">Protection is not a slogan</h2>
+        <p class="prose">
+          The Kunming-Montreal Global Biodiversity Framework, adopted in 2022, asks countries to conserve at least 30% of land,
+          inland waters and ocean by 2030. That target is nicknamed 30×30. A boundary only counts if the life inside it is actually protected,
+          and if the people who live there help decide.
+        </p>
+        <div class="claims-panel">
+          <h3>Four claims this site is built to defend</h3>
+          <ol class="claims">
+            <li>
+              <strong>Loss of abundance is measured, and it is not the same as extinction.</strong>
+              Monitored wildlife populations in the Asia Pacific fell about 60% from 1970 to 2020.
+              That is the Living Planet Index: an average change in population size, not a count of species already gone.
+              Extinction is the end of that line. The baiji has already crossed it.
+            </li>
+            <li>
+              <strong>The main pressure is how land and sea are used.</strong>
+              Habitat change, driven largely by food systems, is the threat reported most often.
+              Overfishing, hunting and trade come next. Pollution is especially noted in this region.
+              Climate change is the decisive threat for reefs. Naming only one of these is how exam answers go thin.
+            </li>
+            <li>
+              <strong>The Asia Pacific is not one ecosystem.</strong>
+              Reefs, great rivers, tropical forests and islands fail in different ways.
+              A dam, a plantation, a marine heatwave and a rat on an atoll are not the same story.
+              Specific places beat a vague “nature is dying.”
+            </li>
+            <li>
+              <strong>Protection works when it is large enough and includes the people who live there.</strong>
+              Pandas improved when reserves and corridors did. Kakapo improved when every bird was managed.
+              The global 30×30 target fails if it is a line on a map that pushes local and Indigenous communities out.
+            </li>
+          </ol>
+        </div>
+        <h3 class="subhead">What you can honestly say you do</h3>
+        <ul class="actions">
+          <li>
+            <strong>Use the precise sentence</strong>
+            <p>Say “monitored populations fell by about 60%,” not “60% of all animals died.” Markers listen for that difference.</p>
+          </li>
+          <li>
+            <strong>Do not buy the animal</strong>
+            <p>Shell, pangolin scales, rhino horn, tiger parts, live birds, and tourism that baits or handles wild animals. If a market needs a threatened species, staying out of it is a real action.</p>
+          </li>
+          <li>
+            <strong>Treat food as a habitat decision</strong>
+            <p>Palm oil, pulp, beef and seafood are the supply chains most often tied to forest and reef loss here. The skill is asking where something came from, not memorizing a boycott slogan.</p>
+          </li>
+          <li>
+            <strong>Remember what reaches the reef</strong>
+            <p>Plastic, fertilizer and sediment move from towns and farms down rivers. Cutting waste matters, and it is still smaller than protecting the forest that holds the soil.</p>
+          </li>
+          <li>
+            <strong>Say who the protection is for</strong>
+            <p>If you argue for 30×30, argue in the same breath for the rights of people who already live in those forests and on those coasts. Parks that expel stewards often lose the biodiversity they were drawn to protect.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section" id="check" aria-labelledby="check-title">
+      <div class="container">
+        <p class="kicker coral">06 — Check</p>
+        <h2 id="check-title">Five questions a marker might ask</h2>
+        <p class="prose">Answer from the page, then check. The point of each explanation is the distinction, not the letter of the option.</p>
+        <form id="quiz-form" novalidate>
+          <fieldset class="quiz-q">
+            <legend>1. According to the 2024 Living Planet Report, about how much did monitored wildlife populations in the Asia Pacific fall between 1970 and 2020?</legend>
+            <label><input type="radio" name="q1" value="0" /> 35%</label>
+            <label><input type="radio" name="q1" value="1" /> 60%</label>
+            <label><input type="radio" name="q1" value="2" /> 73%</label>
+            <label><input type="radio" name="q1" value="3" /> 95%</label>
+            <p class="quiz-why" hidden data-answer="1">Correct. 60% is the Asia Pacific figure. 73% is the global average. 95% is Latin America and the Caribbean. 35% is Europe and Central Asia.</p>
+          </fieldset>
+          <fieldset class="quiz-q">
+            <legend>2. What does that 60% figure actually measure?</legend>
+            <label><input type="radio" name="q2" value="0" /> The share of species that have gone extinct</label>
+            <label><input type="radio" name="q2" value="1" /> The average change in size of monitored wildlife populations</label>
+            <label><input type="radio" name="q2" value="2" /> The share of forest that has been cut</label>
+            <label><input type="radio" name="q2" value="3" /> The number of hotspots that have disappeared</label>
+            <p class="quiz-why" hidden data-answer="1">Correct. The Living Planet Index tracks abundance of monitored populations. A species can decline sharply and still exist. Extinction is a different, final step.</p>
+          </fieldset>
+          <fieldset class="quiz-q">
+            <legend>3. Which pressure does the Living Planet Report say is reported most often, in the Asia Pacific and in every other region?</legend>
+            <label><input type="radio" name="q3" value="0" /> Climate change</label>
+            <label><input type="radio" name="q3" value="1" /> Invasive species</label>
+            <label><input type="radio" name="q3" value="2" /> Habitat loss and degradation, mainly from food systems</label>
+            <label><input type="radio" name="q3" value="3" /> Plastic pollution alone</label>
+            <p class="quiz-why" hidden data-answer="2">Correct. Habitat loss is the most reported threat everywhere. Climate change is the lead threat for corals, and pollution is especially noted in this region — but they are not the top reported threat overall.</p>
+          </fieldset>
+          <fieldset class="quiz-q">
+            <legend>4. In 2024, what share of warm-water reef-building coral species did IUCN class as threatened?</legend>
+            <label><input type="radio" name="q4" value="0" /> About 10%</label>
+            <label><input type="radio" name="q4" value="1" /> About one-third, unchanged since 2008</label>
+            <label><input type="radio" name="q4" value="2" /> 44%</label>
+            <label><input type="radio" name="q4" value="3" /> 96% of all ocean species</label>
+            <p class="quiz-why" hidden data-answer="2">Correct. 44% of reef-building coral species are threatened. The 96% figure is different: it is the share of reef ecosystems classed as Critically Endangered once future warming is included (IUCN, 2026).</p>
+          </fieldset>
+          <fieldset class="quiz-q">
+            <legend>5. What does the Kunming-Montreal “30×30” target ask the world to do by 2030?</legend>
+            <label><input type="radio" name="q5" value="0" /> Cut extinction risk by 30% and stop all fishing</label>
+            <label><input type="radio" name="q5" value="1" /> Protect at least 30% of land, inland waters and ocean</label>
+            <label><input type="radio" name="q5" value="2" /> Restore 30 coral species in the Coral Triangle</label>
+            <label><input type="radio" name="q5" value="3" /> Plant 30 billion trees in Southeast Asia only</label>
+            <p class="quiz-why" hidden data-answer="1">Correct. Target 3 of the 2022 framework is to conserve at least 30% of land, inland water and sea by 2030, with Indigenous peoples and local communities included — not removed.</p>
+          </fieldset>
+          <div class="quiz-actions">
+            <button type="submit" class="btn-primary">Check answers</button>
+            <button type="button" class="btn-outline" id="quiz-reset">Try again</button>
+          </div>
+          <p class="quiz-error" id="quiz-error" role="alert" hidden>Choose an answer for every question before checking.</p>
+          <p class="quiz-score" id="quiz-score" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- GLOSSARY -->
+    <section class="section" aria-labelledby="glossary-title">
+      <div class="container">
+        <h2 id="glossary-title">Words worth knowing</h2>
+        <dl class="glossary">
+          <div>
+            <dt>Biodiversity</dt>
+            <dd>The variety of life, at three levels that exams like to separate: genes, species, and ecosystems. Losing a population can matter before the species itself is gone.</dd>
+          </div>
+          <div>
+            <dt>Endemic</dt>
+            <dd>Found naturally in one place and nowhere else. Island endemics are why a single introduction can be an extinction.</dd>
+          </div>
+          <div>
+            <dt>Biodiversity hotspot</dt>
+            <dd>A region that is unusually rich in endemic species and has already lost most of its original habitat. The list used here follows Conservation International and the Critical Ecosystem Partnership Fund.</dd>
+          </div>
+          <div>
+            <dt>Living Planet Index</dt>
+            <dd>A measure, built by the Zoological Society of London, of the average change in size of monitored vertebrate populations since 1970. It is not a census of every species.</dd>
+          </div>
+          <div>
+            <dt>IUCN Red List</dt>
+            <dd>The global system for extinction risk. The ranks on this site are Critically Endangered, Endangered and Vulnerable — the three “threatened” categories. There is a separate Red List of Ecosystems for whole habitats, such as coral reefs.</dd>
+          </div>
+          <div>
+            <dt>30×30</dt>
+            <dd>A target in the Kunming-Montreal Global Biodiversity Framework (2022): conserve at least 30% of land, inland waters and ocean by 2030, with the participation of Indigenous peoples and local communities.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SOURCES -->
+    <section class="section" id="sources" aria-labelledby="sources-title">
+      <div class="container">
+        <p class="kicker coral">07 — Sources</p>
+        <h2 id="sources-title">Cite these, not this website</h2>
+        <p class="prose">
+          Arc of Life summarizes published reports so you can study them. It is not a new survey.
+          If a teacher asks where a number came from, use the report, and say so.
+        </p>
+        <ul class="sources">
+          <li>
+            <a href="https://www.worldwildlife.org/publications/2024-living-planet-report/" target="_blank" rel="noreferrer">
+              WWF Living Planet Report 2024
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>Global average decline of 73% in monitored wildlife populations, 1970–2020. Asia Pacific −60%. Freshwater −85%, terrestrial −69%, marine −56%. Habitat loss is the most reported threat in every region; pollution is particularly noted in Asia and the Pacific. Hawksbill nesting females on Milman Island −57% (1990–2018).</p>
+          </li>
+          <li>
+            <a href="https://asiapacific.panda.org/?388177/Catastrophic-73-decline-in-the-average-size-of-wildlife-populations-in-just-50-years-reveals-a-system-in-peril---WWFs-Living-Planet-Report" target="_blank" rel="noreferrer">
+              WWF, Living Planet Report coverage for Asia and the Pacific
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>Regional figure of −60%, and the Mekong summary: at least 19% of assessed fishes estimated to be heading toward extinction, 18% already Critically Endangered, citing the Mekong Forgotten Fishes report.</p>
+          </li>
+          <li>
+            <a href="https://iucn.org/press-release/202411/over-40-coral-species-face-extinction-iucn-red-list" target="_blank" rel="noreferrer">
+              IUCN Red List, reef-building corals, 13 November 2024
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>44% of warm-water reef-building coral species are threatened, up from about one-third in the 2008 assessment. Climate change is identified as the main threat. Most corals live in the Indo-Pacific.</p>
+          </li>
+          <li>
+            <a href="https://iucn.org/press-release/202610/virtually-all-coral-reef-ecosystems-face-high-risk-collapse-50-years-iucn-red" target="_blank" rel="noreferrer">
+              IUCN Red List of Ecosystems, coral reefs, 22 October 2026
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>96% of assessed shallow warm-water reef ecosystems are Critically Endangered when future climate risk to 2075 is included, including the Coral Triangle and the Great Barrier Reef. On observed change alone, over the past 50 years, that share would be 24%.</p>
+          </li>
+          <li>
+            <a href="https://www.cbd.int/gbf" target="_blank" rel="noreferrer">
+              Kunming-Montreal Global Biodiversity Framework
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>Adopted at COP15 in 2022. Target 3 is the 30×30 protection goal. The framework is the current global policy language for this topic.</p>
+          </li>
+          <li>
+            <a href="https://www.ipbes.net/global-assessment" target="_blank" rel="noreferrer">
+              IPBES Global Assessment, 2019
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>The five direct drivers, in the order IPBES ranked them globally: land and sea use, direct exploitation, climate change, pollution, invasive alien species.</p>
+          </li>
+          <li>
+            <a href="https://www.coraltriangleinitiative.org/" target="_blank" rel="noreferrer">
+              Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <p>The six-country region and its role as the center of marine biodiversity. Use their pages if you need a map or a country list to show in class.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Arc of Life</p>
+        <p class="note">
+          A study website on biodiversity loss in the Asia Pacific. Figures describe published monitoring, not original fieldwork.
+        </p>
+      </div>
+      <a class="back-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
